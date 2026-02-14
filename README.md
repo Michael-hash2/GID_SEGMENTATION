@@ -1,0 +1,2 @@
+# GID_SEGMENTATION
+Modele_IA
